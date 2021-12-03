@@ -52,7 +52,6 @@ Netflix al igual que Spotify lo usa para potenciar el análisis de sus datos, pe
 
 **Dropbox:**
 Casi el 100 por ciento del código de Dropbox está escrito en Python, siendo usado en el cliente desktop como en la app. El motivo por el que usan Python es porque se puede brindar un soporte multiplataforma, aprendizaje y legibilidad.
-***
 
 ## Bibliografía
 
