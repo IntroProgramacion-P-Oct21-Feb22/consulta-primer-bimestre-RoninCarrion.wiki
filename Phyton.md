@@ -1,4 +1,5 @@
 # Phyton
+![python](https://cosasdedevs.com/media/sections/images/python.png)
 ## ¿Qué es Phyton?
 Phyton es un lenguaje de programación de alto nivel, ya que dentro del lenguaje se encuentra con características y estructuras de datos propias que lo hacen pertenecer a este grupo como:
 * Listas
@@ -11,15 +12,15 @@ Estas características hacen que el programador pueda hacer un trabajo legible y
 ## Ventajas de Phyton 
 Dado el gran avance en la tecnología y la necesitad emergente de su entendimiento, desarrollo y viabilidad, hay diferentes lenguajes de programación que se han ido innovando con el pasar de los años, pero, sin duda alguna hay lenguajes de programación que ofrecen más ventajas comparados con otros. Hablando de Phyton, nos ofrece las siguientes ventajas: 
 
-**Sintaxis:** La sintaxis de Phyton es muy sencilla comparada con otros lenguajes de programación, al simplificar la redacción, a un nivel que simplemente se podría confundir en la redacción de un pseudocódigo. La facilidad de su sintaxis, ayuda al aprendizaje del mismo y de la programación en sí.
+Sintaxis: La sintaxis de Phyton es muy sencilla comparada con otros lenguajes de programación, al simplificar la redacción, a un nivel que simplemente se podría confundir en la redacción de un pseudocódigo. La facilidad de su sintaxis, ayuda al aprendizaje del mismo y de la programación en sí.
 
-**Intérprete:** Dentro de Phyton existe una consola que verifica línea a línea la existencia de un error que trunque el desarrollo de un código. En ocasiones esta consola se puede usar como una calculadora, por sus características atractivas para realizar operaciones matemáticas.
+Intérprete: Dentro de Phyton existe una consola que verifica línea a línea la existencia de un error que trunque el desarrollo de un código. En ocasiones esta consola se puede usar como una calculadora, por sus características atractivas para realizar operaciones matemáticas.
 
-**Librería modelo:** La librería de Python cuenta con la más amplia variedad o casi la mayoría de necesidades básicas que un programador o un aprendiz de programación necesita. Contando así con módulos, estructuras de datos, cadenas, etc.
+Librería modelo: La librería de Python cuenta con la más amplia variedad o casi la mayoría de necesidades básicas que un programador o un aprendiz de programación necesita. Contando así con módulos, estructuras de datos, cadenas, etc.
 
-**Herramientas:** Para la realización de un proyecto y la simplicidad de este, es necesario contar con herramientas apropiadas que ayuden a simplificar el arduo trabajo de un programador. Este es el caso de Python contando con una amplia variedad de estas, siendo la más importante Cpython.
+Herramientas: Para la realización de un proyecto y la simplicidad de este, es necesario contar con herramientas apropiadas que ayuden a simplificar el arduo trabajo de un programador. Este es el caso de Python contando con una amplia variedad de estas, siendo la más importante Cpython.
 
-**Utilidad en varios campos:** Dada su simplicidad y el fácil aprendizaje que requiere Python, junto con sus herramientas, ha sido usado en varios campos, tecnológicos, científicos, educación. Posteriormente detallaremos en qué empresas e instituciones educativas que es utilizado Python para la realización de tareas y el desenvolvimiento de trabajos.
+Utilidad en varios campos: Dada su simplicidad y el fácil aprendizaje que requiere Python, junto con sus herramientas, ha sido usado en varios campos, tecnológicos, científicos, educación. Posteriormente detallaremos en qué empresas e instituciones educativas que es utilizado Python para la realización de tareas y el desenvolvimiento de trabajos.
 
 ## Desventajas
 Ejecución más lenta que en los lenguajes no interpretados.
@@ -35,23 +36,84 @@ Python es el lenguaje de programación por excelencia. Esto debido a que soporta
 Es por ello que algunas de las más grandes empresas del mundo lo usan, y a continuación detallaremos algunas de las más importantes:
 
 **Google:**
+![Google](http://assets.stickpng.com/images/580b57fcd9996e24bc43c51f.png)
 El gigante tecnológico que brinda servicios donde se incluyen YouTube, Stadia, entre otros. Parece muy curiosa la filosofía que manejaba en sus inicios, la cual enunciaba “Python donde podamos, C++ donde debemos”. Aunque Google por su gran variedad de servicios necesita de una gran variedad de lenguajes de programación, Python hoy en día recibe soporte prioritario por parte de Google.
 
 **Instagram:**
+![Insta](https://logos-marcas.com/wp-content/uploads/2020/04/Instagram-Logo.png)
 Python logró integrarse de manera satisfactoria a Instagram debido a la implementación del marco web Django, el cual se encuentra en su totalidad escrito en Python. El uso de este lenguaje se basó por su filosofía “hacerlo simple primero”. Además, su uso ayudó al backend de Instagram, ya que permitió un mejor manejo de los recursos, para de esta manera procesar más usuarios. 
 
 **Spotify:** 
+![Spotify](https://logodownload.org/wp-content/uploads/2016/09/Spotify-logo.png)
+
 La gran empresa de streaming musical, defiende de manera firme a Python, esto debido a que lo usan principalmente para análisis de datos y servicios de back-end. La razón por la cual la empresa se decidió por este lenguaje, es debido a la rapidez que tiene el proceso de desarrollo cuando se escribe y codifica en Python. Spotify usa más de 6000 procesos Python individuales, los cuales trabajan juntos sobre los nodos del clúster Hadoop.
 
 **Facebook:**
+![Facebook](https://1000marcas.net/wp-content/uploads/2019/12/Facebook-logo.png)
 Aunque no es el lenguaje más usado de la empresa, si se lleva su tercer lugar, solo por detrás de C ++ y su dialecto PHP patentado, Hack.
 Python es responsable de numerosos servicios de gestión de infraestructura.
 
 **Netflix:**
+![Netflix](http://assets.stickpng.com/images/580b57fcd9996e24bc43c529.png)
 Netflix al igual que Spotify lo usa para potenciar el análisis de sus datos, pero no se detiene ahí. Netflix al permitirle a sus ingenieros elegir el lenguaje en el cual pueden programar, ha notado el incremento en el uso de Python. Existen otros lugares dentro de la plataforma en los que se utiliza este lenguaje, por ejemplo, en los procesos de Central Alert Gateway o en aplicaciones mono como lo es el rastrear y verificar algún cambio en el historial o políticas relacionadas con la seguridad EC2.
 
 **Dropbox:**
+![Dropbox](https://logos-marcas.com/wp-content/uploads/2020/11/Dropbox-Emblema.png)
+
 Casi el 100 por ciento del código de Dropbox está escrito en Python, siendo usado en el cliente desktop como en la app. El motivo por el que usan Python es porque se puede brindar un soporte multiplataforma, aprendizaje y legibilidad.
+
+## Procesos de Instalación 
+Actualmente Python es un lenguaje de programación multiplataforma, es decir que es compatible para Windows, Linux/Unix, Mac OS X.
+En este caso les mostraremos como instalarlo en sistemas operativos Windows. 
+
+**Paso 1:**
+Nos dirigiremos a la página oficial de Python: [https://www.python.org/](Python Oficial). Luego, nos dirigimos al apartado Downloads. 
+
+![p1](https://i.ibb.co/tH7tXLH/1.png)
+
+**Paso 2:**
+Damos clic en la versión de Python que deseamos descargar. Seleccionamos el archivo que sea compatible con nuestro computador.
+Nota: Es muy importante que se descargue el archivo que dice "installer".
+
+![p2](https://i.ibb.co/b6r5DJh/2.png)
+
+**Paso 3:**
+Una vez descargado el archivo, procedemos a su instalación. Damos doble clic sobre el ejecutable y esperemos a que se presente la ventana de instalación.
+![p3](https://i.ibb.co/MC0T4Bp/3.png)
+
+**Paso 4:**
+Cuando aparezca la pantalla de instalación es muy importante que marquemos la opción "Add Python to PATH", es importante ya que si no agrega Python a la RUTA en su sistema operativo Windows, no podrá ejecutar el intérprete de Python, iniciar un entorno de programación virtual o ejecutar comandos como pip install desde la terminal.
+Luego se elije el tipo de instalación, si se desea una instalación personalizada o por defecto. 
+
+![p4](https://i.ibb.co/6nrQw6Q/4.png)
+
+**Paso 5:**
+El proceso de instalación comenzará y tendremos que esperar hasta que este culmine.
+
+![p5](https://i.ibb.co/VxDwcyK/Whats-App-Image-2021-12-05-at-12-35-13-4.jpg)
+
+**Paso 6:**
+Una vez el proceso concluya, damos clic en "close".
+
+![p6](https://i.ibb.co/DgQrJ0p/6.png)
+
+**Paso 7:**
+Para comprobar que nuestro computador tiene instalado Python, debemos dar presionar la tecla "windows + r". Posteriormente, se abrirá una pequeña casilla en la cual deberemos digitar "cmd" y damos clic en "aceptar".
+
+![p7](https://i.ibb.co/7CCw3KH/7.png)
+
+**Paso 8:**
+Se abrirá una consola propia del sistema Windows. En este apartado debemos introducir la palabra "python" y dar un enter. (Escribir la palabra tal y como lo muestra la imagen).
+
+![p8](https://i.ibb.co/n8cxK65/Whats-App-Image-2021-12-05-at-12-35-13-7.jpg)
+
+**Paso 9:**
+Se desplegará un texto dentro de la consola indicando que Python se encuentra correctamente instalado, aparte nos indica la versión que nuestro dispositivo posee. Y listo, tu ordenador posee uno de los lenguajes de programación más top del medio con el cual podrás adentrarte al maravilloso mundo de la programación. ¡Buena suerte! 
+
+![p9](https://i.ibb.co/d5X7ShJ/9.png)
+
+
+*
 
 ## Bibliografía
 
@@ -65,5 +127,3 @@ Nel, S. (5 de Agosto de 2021). Scribd. Obtenido de Actividad 1 - Ventajas y Desv
 Salcedo, L. (18 de Junio de 2018). Mi Diario Python. Obtenido de 9 empresas de Internet que utilizan Python: https://pythondiario.com/2018/06/9-empresas-de-internet-que-utilizan.html
 Tokyo School. (16 de Julio de 2021). Tokyo School. Obtenido de ¿Quiénes usan Python? Descubre las empresas que utilizan este lenguaje: https://www.tokioschool.com/noticias/quienes-usan-python-empresas/
 Vasquez, F. (6 de Enero de 2019). KEEPCODING. Obtenido de Ventajas y Desventajas de Python: https://keepcoding.io/blog/ventajas-y-desventajas-de-python/#Desventajas_de_Python
-
-
