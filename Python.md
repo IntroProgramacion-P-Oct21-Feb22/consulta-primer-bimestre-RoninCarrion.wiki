@@ -1,4 +1,7 @@
 # Python
+
+Escrito por Ronin Carrión y José Luis Benítez.
+                                               
 ![python](https://cosasdedevs.com/media/sections/images/python.png)
 ## ¿Qué es Python?
 Python es un lenguaje de programación de alto nivel, ya que dentro del lenguaje se encuentra con características y estructuras de datos propias que lo hacen pertenecer a este grupo como:
@@ -112,6 +115,11 @@ Se desplegará un texto dentro de la consola indicando que Python se encuentra c
 
 ![p9](https://i.ibb.co/d5X7ShJ/9.png)
 
+## Ejemplos Python
+
+![p15](https://i.ibb.co/ypg9btL/Whats-App-Image-2021-12-05-at-22-09-40.jpg)
+
+![p13](https://i.ibb.co/G0MmXpy/Whats-App-Image-2021-12-05-at-22-09-11.jpg)
 
 *
 
@@ -146,3 +154,4 @@ Tokyo School. (16 de Julio de 2021). Tokyo School. Obtenido de ¿Quiénes usan P
 Vasquez, F. (6 de Enero de 2019). KEEPCODING. Obtenido de Ventajas y Desventajas de Python: https://keepcoding.io/blog/ventajas-y-desventajas-de-python/#Desventajas_de_Python
 
 Wilsson, C. (2006). Logo Spotify [Ilustración]. Logo Download. https://es.logodownload.org/spotify-logo/
+
